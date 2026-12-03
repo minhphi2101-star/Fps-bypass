@@ -1,0 +1,19 @@
+{
+	"geode": "4.0.0",
+	"gd": "*",
+	"id": "minhphi.fps_bypass",
+	"name": "FPS Bypass",
+	"version": "v1.0.0",
+	"developer": "minhphi",
+	"description": "Dat FPS tuy chinh cho Geometry Dash.",
+	"settings": {
+		"fps": {
+			"type": "int",
+			"name": "FPS muc tieu",
+			"default": 90,
+			"min": 30,
+			"max": 360,
+			"control": { "slider": true, "input": true }
+		}
+	}
+}
